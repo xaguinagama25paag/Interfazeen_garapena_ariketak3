@@ -1,0 +1,31 @@
+﻿<Window x:Class="Ariketa3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Ariketa3"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Label Content="MIS IMAGENES" HorizontalAlignment="Left" Margin="334,10,0,0" VerticalAlignment="Top" FontFamily="Comic Sans MS" FontWeight="Bold" Height="38" Width="127"/>
+        <Label Content="1ª Fila" HorizontalAlignment="Left" Margin="51,98,0,0" VerticalAlignment="Top" FontFamily="Comic Sans MS" Height="32" Width="71"/>
+        <ComboBox HorizontalAlignment="Left" Margin="51,130,0,0" VerticalAlignment="Top" Width="85" SelectionChanged="ComboBox_SelectionChanged" Name="comboboxa">
+        </ComboBox>
+        <Border BorderBrush="Black" BorderThickness="1" Margin="39,271,646,54"/>
+        <Label Content="2ª Fila" HorizontalAlignment="Left" Margin="51,257,0,0" VerticalAlignment="Top" FontFamily="Comic Sans MS" Height="28" Width="55" Background="White"/>
+        <Label Content="Imagen 4" HorizontalAlignment="Left" Margin="65,287,0,0" VerticalAlignment="Top" FontFamily="Comic Sans MS" Height="26" Width="76"/>
+        <Label Content="Imagen 5" HorizontalAlignment="Left" Margin="65,313,0,0" VerticalAlignment="Top" FontFamily="Comic Sans MS" Height="26" Width="76"/>
+        <Label Content="Imagen 6" HorizontalAlignment="Left" Margin="65,339,0,0" VerticalAlignment="Top" FontFamily="Comic Sans MS" Height="26" Width="76"/>
+        <CheckBox HorizontalAlignment="Left" Margin="51,292,0,0" VerticalAlignment="Top" Name="lau" Checked="BoxChecked1" Unchecked="BoxChecked1"/>
+        <CheckBox HorizontalAlignment="Left" Margin="51,318,0,0" VerticalAlignment="Top" x:Name="bost"  Checked="BoxChecked2" Unchecked="BoxChecked2"/>
+        <CheckBox HorizontalAlignment="Left" Margin="51,344,0,0" VerticalAlignment="Top" x:Name="sei"  Checked="BoxChecked3" Unchecked="BoxChecked3"/>
+        <Image HorizontalAlignment="Left" Height="100" Margin="207,91,0,0" VerticalAlignment="Top" Width="150" Name="argazki1" Source="/tree1.jpeg" Visibility="Hidden"/>
+        <Image HorizontalAlignment="Left" Height="100" Margin="591,91,0,0" VerticalAlignment="Top" Width="150" x:Name="argazki3" Source="/tree1.jpeg" Visibility="Hidden"/>
+        <Image HorizontalAlignment="Left" Height="100" Margin="400,91,0,0" VerticalAlignment="Top" Width="150" x:Name="argazki2" Source="/tree1.jpeg" Visibility="Hidden"/>
+        <Image HorizontalAlignment="Left" Height="100" Margin="207,233,0,0" VerticalAlignment="Top" Width="150" x:Name="argazki4" Source="/tree1.jpeg" Visibility="Hidden"/>
+        <Image HorizontalAlignment="Left" Height="100" Margin="591,233,0,0" VerticalAlignment="Top" Width="150" x:Name="argazki6" Source="/tree1.jpeg" Visibility="Hidden"/>
+        <Image HorizontalAlignment="Left" Height="100" Margin="400,233,0,0" VerticalAlignment="Top" Width="150" x:Name="argazki5" Source="/tree1.jpeg" Visibility="Hidden"/>
+        <Button Content="SALIR" HorizontalAlignment="Left" Margin="533,345,0,0" VerticalAlignment="Top" Height="61" Width="248" Click="Sal"/>
+
+    </Grid>
+</Window>
